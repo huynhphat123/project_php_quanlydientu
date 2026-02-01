@@ -8,8 +8,7 @@ uploads/** linguist-vendored
 vendor/** linguist-vendored
 js/vendor/** linguist-vendored
 
-# Treat minified CSS as generated (ignore in stats) — keep CSS counted but ignore generated/minified
-css/*.min.css linguist-generated
+# (Keep CSS counted) — do not mark minified CSS as generated so CSS appears in stats
 
 # If you're using Blade templates (.blade.php) count them as PHP
 *.blade.php linguist-language=PHP

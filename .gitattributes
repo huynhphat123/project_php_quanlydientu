@@ -1,21 +1,22 @@
 # GitHub Linguist overrides for accurate language stats
 # Mark large static asset dirs as vendored so they don't count towards repo language breakdown
-components/* linguist-vendored
-docs/* linguist-vendored
-img/* linguist-vendored
-uploads/* linguist-vendored
-vendor/* linguist-vendored
-js/vendor/* linguist-vendored
+components/** linguist-vendored
+docs/** linguist-vendored
+img/** linguist-vendored
+fonts/** linguist-vendored
+uploads/** linguist-vendored
+vendor/** linguist-vendored
+js/vendor/** linguist-vendored
 
-# Treat minified CSS as generated (ignore in stats)
+# Treat minified CSS as generated (ignore in stats) — keep CSS counted but ignore generated/minified
 css/*.min.css linguist-generated
 
-# If you're using Blade templates (.blade.php) but want them counted as PHP
+# If you're using Blade templates (.blade.php) count them as PHP
 *.blade.php linguist-language=PHP
 
-# Hide common static/html assets from language stats so PHP becomes dominant
+# Hide common static/html assets and documentation from language stats so PHP/JS/CSS dominate
 *.html linguist-vendored
 components/**/*.html linguist-vendored
-css/* linguist-vendored
-assets/* linguist-vendored
-/*.html linguist-vendored
+docs/**/*.html linguist-vendored
+assets/** linguist-vendored
+uploads/** linguist-vendored
